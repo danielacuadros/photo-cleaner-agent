@@ -1,0 +1,76 @@
+{
+  "app": {
+    "title": "Photo Cleaner Agent",
+    "subtitle": "Escanea y organiza tus archivos multimedia de forma segura",
+    "language": "Idioma"
+  },
+  "nav": {
+    "scan": "Configurar Escaneo",
+    "results": "Resultados",
+    "recycleBin": "Papelera"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "runId": "ID de Ejecucion",
+    "baseDir": "Directorio Base",
+    "refresh": "Actualizar",
+    "noData": "Sin datos",
+    "errorPrefix": "Error"
+  },
+  "scan": {
+    "title": "Configuracion de Escaneo",
+    "description": "Configura parametros y ejecuta un nuevo analisis.",
+    "sourceDirs": "Directorios de origen (una ruta por linea)",
+    "mode": "Modo",
+    "threshold": "Umbral pHash",
+    "runButton": "Ejecutar Escaneo",
+    "running": "Ejecutando escaneo...",
+    "lastRun": "Ultima ejecucion",
+    "modes": {
+      "copy": "copiar",
+      "move": "mover",
+      "delete": "eliminar"
+    }
+  },
+  "results": {
+    "title": "Resultados de Escaneo",
+    "description": "Revisa el resumen y el detalle de archivos procesados.",
+    "loadRun": "Cargar Ejecucion",
+    "loadLatest": "Cargar Ultima",
+    "summary": {
+      "total": "Total",
+      "unique": "Unicos",
+      "duplicates": "Duplicados",
+      "screenshots": "Capturas"
+    },
+    "table": {
+      "source": "Origen",
+      "category": "Categoria",
+      "action": "Accion",
+      "reason": "Motivo",
+      "output": "Salida"
+    },
+    "emptyTitle": "No hay ejecucion seleccionada",
+    "emptyDescription": "Ejecuta un escaneo o ingresa un id para cargar resultados."
+  },
+  "recycleBin": {
+    "title": "Papelera",
+    "description": "Restaura archivos eliminados o vacia la papelera.",
+    "loadButton": "Cargar Items",
+    "restore": "Restaurar",
+    "empty": "Vaciar Papelera",
+    "emptyConfirmTitle": "Vaciar papelera",
+    "emptyConfirmDescription": "Esta accion elimina permanentemente los items activos. Continuar?",
+    "emptyStateTitle": "La papelera esta vacia",
+    "emptyStateDescription": "No hay archivos activos en la papelera para este directorio base.",
+    "table": {
+      "id": "ID Item",
+      "originalPath": "Ruta Original",
+      "binPath": "Ruta en Papelera",
+      "deletedAt": "Eliminado En",
+      "actions": "Acciones"
+    }
+  }
+}

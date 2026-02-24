@@ -1,0 +1,76 @@
+{
+  "app": {
+    "title": "Photo Cleaner Agent",
+    "subtitle": "Scan and organize your media safely",
+    "language": "Language"
+  },
+  "nav": {
+    "scan": "Scan Config",
+    "results": "Results",
+    "recycleBin": "Recycle Bin"
+  },
+  "common": {
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "runId": "Run ID",
+    "baseDir": "Base Directory",
+    "refresh": "Refresh",
+    "noData": "No data available",
+    "errorPrefix": "Error"
+  },
+  "scan": {
+    "title": "Scan Configuration",
+    "description": "Configure scan settings and run a new media analysis.",
+    "sourceDirs": "Source Directories (one path per line)",
+    "mode": "Mode",
+    "threshold": "pHash Threshold",
+    "runButton": "Run Scan",
+    "running": "Running scan...",
+    "lastRun": "Last run",
+    "modes": {
+      "copy": "copy",
+      "move": "move",
+      "delete": "delete"
+    }
+  },
+  "results": {
+    "title": "Scan Results",
+    "description": "Review summary and processed file details.",
+    "loadRun": "Load Run",
+    "loadLatest": "Load Latest",
+    "summary": {
+      "total": "Total",
+      "unique": "Unique",
+      "duplicates": "Duplicates",
+      "screenshots": "Screenshots"
+    },
+    "table": {
+      "source": "Source",
+      "category": "Category",
+      "action": "Action",
+      "reason": "Reason",
+      "output": "Output"
+    },
+    "emptyTitle": "No run selected",
+    "emptyDescription": "Run a scan or provide a run id to load results."
+  },
+  "recycleBin": {
+    "title": "Recycle Bin",
+    "description": "Restore deleted files or permanently clear the bin.",
+    "loadButton": "Load Items",
+    "restore": "Restore",
+    "empty": "Empty Bin",
+    "emptyConfirmTitle": "Empty recycle bin",
+    "emptyConfirmDescription": "This action permanently deletes all active items. Continue?",
+    "emptyStateTitle": "Recycle bin is empty",
+    "emptyStateDescription": "No active files in recycle bin for this base directory.",
+    "table": {
+      "id": "Item ID",
+      "originalPath": "Original Path",
+      "binPath": "Bin Path",
+      "deletedAt": "Deleted At",
+      "actions": "Actions"
+    }
+  }
+}
